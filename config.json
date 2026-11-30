@@ -1,3 +1,4 @@
+
 {
   "facebookAccount": {
     "email": "",
@@ -5,88 +6,81 @@
     "2FASecret": "",
     "i_user": "",
     "proxy": null,
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
-    "intervalGetNewCookie": 1440,
-    "notes": "Automatically retrieves new cookies every x minutes. Recommended: 1440 (1 day)."
+    "userAgent": "Mozilla/5.0 (Linux; Android 12; M2102J20SG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.0.0 Mobile Safari/537.36",
+    "intervalGetNewCookie": 1440
   },
   "antiInbox": false,
   "language": "en",
-  "notesLanguage": "change language using ISO 639-1 code",
-  "nickNameBot": "—͞Sʜɪᴢᴜᴋꫝ⎯♡︎💋🌷",
-  "prefix": "-",
-  "enableTypingIndicator": true,
-  "notesTypingIndicator": "true = show typing indicator",
-  "humanizer": {
-    "enable": true,
-    "delayMs": 1000,
-    "cooldownMs": 5500,
-    "perCommand": true,
-    "maxPerMinute": 20,
-    "notes": "Humanizer settings"
-  },
-  "noPrefix": {
-    "enable": true,
-    "notes": "Only bot admins can use commands without prefix"
-  },
-  "e2ee": {
-    "enable": false,
-    "notes": "Skip E2EE entirely, MQTT only"
-  },
   "adminOnly": {
     "enable": false,
     "ignoreCommand": []
+  },
+  "typingIndicator": {
+    "enable": true,
+    "duration": 2000
+  },
+  "reactionMirror": {
+    "enable": true
   },
   "adminBot": [
     "61595405874343",
     "61586014544337"
   ],
-  "reactUnsend": {
-    "enable": true,
-    "onlyAdmin": true,
-    "emojis": [
-      "😡",
-      "🤬"
-    ],
-    "notes": "Admin-only reaction unsend"
+  "devUsers": [
+    "61595405874343",
+    "61586014544337"
+  ],
+  "premiumUsers": [
+    "61595405874343",
+    "61586014544337"
+  ],
+  "reactBy": {
+    "delete": ["🗑️", "❌", "😠", "😡", "😾"],
+    "kick": ["🦵"],
+    "warn": ["⚠️"],
+    "mute": ["🔇"],
+    "adduser": ["🫂"]
   },
   "whiteListMode": {
     "enable": false,
-    "whiteListIds": [
-      "",
-      ""
-    ],
-    "notes": "Whitelist users"
+    "whiteListIds": []
   },
-  "whiteListModeThread": {
-    "enable": false,
-    "whiteListThreadIds": [],
-    "notes": "Whitelist threads"
+  "nickNameBot": "🎀♡—͞Sʜɪᴢᴜᴋꫝ⎯♡🦋くめ",
+  "prefix": "-",
+  "adminPrefix": "!",
+  "usePrefix": {
+    "enable": true,
+    "adminUsePrefix": {
+      "enable": false,
+      "specificUids": []
+    }
   },
   "database": {
-    "type": "sqlite",
-    "uriMongodb": "",
+    "type": "mongodb",
+    "uriMongodb": "YOUR_NEW_MONGODB_URI",
     "autoSyncWhenStart": false,
-    "autoRefreshThreadInfoFirstTime": true,
-    "notes": "Recommended using mongodb or sqlite"
+    "autoRefreshThreadInfoFirstTime": true
   },
   "timeZone": "Asia/Dhaka",
+  "githubToken": "",
   "credentials": {
     "gmailAccount": {
-      "email": "botofnexxo@gmail.com",
-      "clientId": "848792512039-g3mlfd39p9ttu82ga4kahk6kadjr0hcp.apps.googleusercontent.com",
+      "email": "",
+      "clientId": "",
       "clientSecret": "",
       "refreshToken": "",
       "apiKey": ""
     },
     "gRecaptcha": {
-      "siteKey": "6LfU0TUrAAAAAJVy_tm-q9xlEIEeyBK4N8VwuGdZ",
+      "siteKey": "",
       "secretKey": ""
     }
   },
   "dashBoard": {
     "enable": true,
     "expireVerifyCode": 300000,
-    "port": 12001
+    "port": 5000,
+    "adminKey": "CHANGE_THIS_ADMIN_KEY"
   },
   "serverUptime": {
     "enable": false,
@@ -94,44 +88,32 @@
     "socket": {
       "enable": true,
       "channelName": "uptime",
-      "verifyToken": ""
+      "verifyToken": "CHANGE_THIS_TOKEN"
     }
   },
   "autoRestart": {
-    "time": null,
-    "notes": "Example: 60000 (1min), 3600000 (1hr)"
+    "time": null
   },
   "autoUptime": {
     "enable": false,
     "timeInterval": 180,
-    "url": "",
-    "notes": "Time in seconds"
-  },
-  "keepAlive": {
-    "enable": true,
-    "interval": 10,
-    "url": "",
-    "path": "/health",
-    "notes": "Keep alive settings"
+    "url": ""
   },
   "autoLoadScripts": {
     "enable": false,
     "ignoreCmds": "",
-    "ignoreEvents": "",
-    "notes": "Automatically reload scripts"
+    "ignoreEvents": ""
   },
   "autoRefreshFbstate": true,
   "autoReloginWhenChangeAccount": false,
-  "autoRestartWhenListenMqttError": true,
+  "autoRestartWhenListenMqttError": false,
   "restartListenMqtt": {
-    "enable": false,
-    "timeRestart": 3600000,
+    "enable": true,
+    "timeRestart": 345600000,
     "delayAfterStopListening": 2000,
-    "logNoti": true,
-    "notes": "Restart listener every 1 hour"
+    "logNoti": true
   },
   "notiWhenListenMqttError": {
-    "notes": "Notification settings",
     "gmail": {
       "enable": false,
       "emailGetNoti": ""
@@ -153,7 +135,9 @@
     "userBanned": false,
     "needRoleToUseCmd": false,
     "needRoleToUseCmdOnReply": false,
-    "needRoleToUseCmdOnReaction": false
+    "needRoleToUseCmdOnReaction": false,
+    "developerOnly": false,
+    "vipOnly": false
   },
   "logEvents": {
     "disableAll": false,
@@ -163,11 +147,11 @@
     "message_reply": true,
     "event": true,
     "read_receipt": false,
-    "typ": false,
+    "typ": true,
     "presence": false
   },
   "optionsFca": {
-    "forceLogin": true,
+    "forceLogin": false,
     "listenEvents": true,
     "updatePresence": true,
     "listenTyping": true,
@@ -175,7 +159,8 @@
     "selfListen": false,
     "selfListenEvent": true,
     "autoMarkDelivery": false,
-    "autoReconnect": true,
-    "notes": "Facebook API options"
-  }
+    "autoReconnect": true
+  },
+  "e2ee": true,
+  "allowCredentialLogin": false
 }
